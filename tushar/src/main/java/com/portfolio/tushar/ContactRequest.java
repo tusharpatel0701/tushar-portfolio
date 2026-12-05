@@ -1,0 +1,10 @@
+package com.portfolio.tushar;
+
+import jakarta.validation.constraints.*;
+
+public record ContactRequest(
+    @NotBlank @Size(max = 80) String name,
+    @NotBlank @Email @Size(max = 120) String email,
+    @NotBlank @Size(min = 10, max = 2000) String message,
+    String website   // honeypot: real user isko kabhi nahi bharega
+) {}
