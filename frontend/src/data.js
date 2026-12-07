@@ -82,6 +82,20 @@ export const projects = [
     url: "https://devpilot-bice.vercel.app",
     year: "Dec 2025",
   },
+    {
+    id: "flight-price",
+    kind: "ML · Data",
+    title: "Flight Price Prediction",
+    sub: "Kaggle regression project",
+    desc: "Predicts Indian domestic flight ticket prices from airline, route, class, stops and days left. Compared 9 regression models, from a Linear Regression baseline (R² 0.908) to a feature-engineered LightGBM with 5-fold CV R² of 0.974.",
+    stack: ["Python", "scikit-learn", "LightGBM", "pandas", "Matplotlib"],
+    url: "https://github.com/tusharpatel0701/flight-price-prediction",
+    cta: "View on GitHub",
+    year: "Nov 2026",
+    video: "/flight-price-demo.mp4",
+    poster: "/flight-price-poster.jpg"
+  },
+
   {
     id: "getplaced",
     kind: "Full-stack",
@@ -111,6 +125,7 @@ export const skills = [
   { group: "Frontend", items: ["React.js", "Next.js", "HTML", "CSS", "Bootstrap"] },
   { group: "Databases", items: ["MySQL", "PostgreSQL", "PGVector", "Redis", "SQLite3"] },
   { group: "AI", items: ["Spring AI", "RAG", "Ollama", "Groq", "Semantic search"] },
+  { group: "ML & Data", items: ["scikit-learn", "pandas", "NumPy", "Seaborn", "Matplotlib"] },
   { group: "Tools", items: ["Git", "GitHub", "Docker", "Postman", "Maven"] },
   { group: "Core CS", items: ["Data Structures & Algorithms", "DBMS", "OOP"] },
 ];

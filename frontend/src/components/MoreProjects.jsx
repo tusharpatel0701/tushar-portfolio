@@ -2,7 +2,7 @@ import { useState } from "react";
 import { projects, profile } from "../data.js";
 
 export default function MoreProjects() {
-  const more = projects.slice(3);
+  const more = projects.slice(4);
   const [open, setOpen] = useState(-1);
 
   if (more.length === 0) return null;
