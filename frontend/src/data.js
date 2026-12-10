@@ -97,6 +97,20 @@ export const projects = [
   },
 
   {
+  id: "customer-churn",
+  kind: "ML · Classification",
+  title: "Customer Churn Prediction",
+  sub: "Kaggle binary classification project",
+  desc: "Predicts whether a bank customer will exit a financial institution using customer demographics, credit score, account balance, product usage and activity. Compared 12 classification model configurations and achieved an F1 Score of 0.64610 using a hyperparameter-tuned Gradient Boosting classifier with an optimized probability threshold of 0.34.",
+  stack: ["Python", "scikit-learn", "XGBoost", "LightGBM", "CatBoost", "pandas"],
+  url: "https://github.com/tusharpatel0701/Customer-Churn-Prediction",
+  cta: "View on GitHub",
+  year: "Dec 2026",
+  video: "/customer-churn-demo.mp4",
+  poster: "/customer-churn-poster.jpg"
+},
+
+  {
     id: "getplaced",
     kind: "Full-stack",
     title: "GetPlaced",
@@ -113,7 +127,7 @@ export const projects = [
     sub: "Smart India Hackathon 2025 · Grand Finalist",
     desc: "A Smart system to manage crowds, parking and pilgrim experience at large temples. Pilgrims book darshan, parking or Aarti slots and enter with QR codes after Aadhaar and OTP verification. Admins can Monitor live entry and exit using QR-based access. Add, schedule, and manage Aarti sessions with limited capacity. View real-time crowd heatmaps from camera and drone feeds.",
     stack: ["Vue", "Flask", "Capacitor", "Twilio", "QR codes", "IoT"],
-    url: "https://github.com/The-New-Kid/Codecatalysts",   // apni asli repo ka link daalna
+    url: "https://github.com/The-New-Kid/Codecatalysts",   
     cta: "View on GitHub",
     year: "2025",
   },

@@ -1,6 +1,6 @@
 import { projects } from "../data.js";
 
-const FEATURED = 4;
+const FEATURED = 5;
 
 function Frame({ p }) {
   const host = p.url ? p.url.replace("https://", "") : "in development";
